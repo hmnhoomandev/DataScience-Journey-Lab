@@ -1,3 +1,13 @@
+## 🚧 Project Status
+
+This project is currently under active development and is not yet complete.
+
+New features, improvements, and refinements are being added continuously as part of my learning journey in Data Analytics, Data Science, Machine Learning, and AI Engineering.
+
+The current version represents an ongoing work-in-progress, and the architecture, functionality, and documentation may evolve over time.
+
+Feedback, suggestions, and contributions are always welcome.
+
 # Data Science Journey Lab
 
 AI-Powered Interactive Data Analyst & Data Scientist Simulator.
